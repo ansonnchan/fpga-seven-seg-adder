@@ -1,0 +1,35 @@
+# Lab handout (course material - do not upload)
+lab4.2025.pdf
+
+# macOS
+.DS_Store
+
+# Quartus Prime build output
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+qdb/
+tmp-clearbox/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.sof
+*.pof
+*.sld
+*.qarlog
+*_assignment_defaults.qdf
+c5_pin_model_dump.txt
+PLLJ_PLLSPE_INFO.txt
+
+# Questa / ModelSim
+work/
+transcript
+*.wlf
+modelsim.ini
+vsim.wlf
