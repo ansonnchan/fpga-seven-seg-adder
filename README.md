@@ -10,8 +10,9 @@ This is my work for **Lab 4 of CPEN 211 (UBC, 2025W)**. The lab handout isn't in
 
 ## Demo
 
-<!-- TODO: add demo video of loading A and B and reading the sum on HEX1–HEX0 -->
-*Demo video coming soon.*
+Loading A and B with SW9/SW8 and SW3–SW0, clocking with KEY1, and reading A + B on HEX1–HEX0:
+
+[▶ Watch the demo (`assets/fpga-seven-seg-demo.mp4`)](assets/fpga-seven-seg-demo.mp4)
 
 ### Simulation
 
