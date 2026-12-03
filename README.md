@@ -12,7 +12,8 @@ This is my work for **Lab 4 of CPEN 211 (UBC, 2025W)**. The lab handout isn't in
 
 Loading A and B with SW9/SW8 and SW3–SW0, clocking with KEY1, and reading A + B on HEX1–HEX0:
 
-[▶ Watch the demo (`assets/fpga-seven-seg-demo.mp4`)](assets/fpga-seven-seg-demo.mp4)
+https://github.com/user-attachments/assets/a1950e9e-f3b5-49ad-8745-c5cf9a5ac6ab
+
 
 ### Simulation
 
